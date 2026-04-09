@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial release
 - Lightbulb sign when LSP code actions are available on current line
 - Async LSP requests with generation-counter stale-response handling
-- Configurable sign text, highlight group, and extmark priority
+- Configurable sign text and highlight group
 - Zero-config auto-loading via `plugin/` directory
 
 [0.1.0]: https://github.com/swaits/tiny-lightbulb.nvim/releases/tag/v0.1.0
