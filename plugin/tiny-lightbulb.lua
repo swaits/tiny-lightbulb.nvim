@@ -1,0 +1,1 @@
+require("tiny-lightbulb").setup()
