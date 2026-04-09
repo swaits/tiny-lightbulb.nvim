@@ -28,6 +28,18 @@ Add to your `vim.pack.add()` call:
 
 Done. The plugin auto-loads with sensible defaults.
 
+## Recommended setup
+
+To prevent the gutter from expanding and contracting as the lightbulb
+appears and disappears, reserve the sign column width up front:
+
+```lua
+vim.o.signcolumn = "yes:2"  -- room for a diagnostic + the lightbulb
+```
+
+Without this, Neovim's default `auto` behavior will shift your text left
+and right as signs come and go.
+
 ## Configuration
 
 All options are optional. Call `setup()` only if you want to customize:
